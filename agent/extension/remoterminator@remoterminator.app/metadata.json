@@ -1,0 +1,8 @@
+{
+  "uuid": "remoterminator@remoterminator.app",
+  "name": "Remoterminator",
+  "description": "Lets your paired phone see the lock screen, switch windows and open apps on this computer.",
+  "shell-version": ["46", "47", "48"],
+  "session-modes": ["user", "unlock-dialog"],
+  "version-name": "1.0"
+}
